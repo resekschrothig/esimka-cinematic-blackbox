@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eSIMKA Cinematic Blackbox | 中国大陆可用 eSIM、香港 IP、自动发货与长期短信方案</title>
+  <meta name="description" content="基于 cinematic blackbox 风格的 eSIM 独立页：面向中国大陆与跨境用户，低至 3.5 CNY/G，支持香港 IP、香港号码短信、免国内实名流程、自动发货、无需邮寄与续费保号。">
+  <meta name="keywords" content="中国大陆可用 eSIM,eSIM 国际网络,香港 IP eSIM,原生 IP eSIM,香港号码短信,自动发货 eSIM,免国内实名流程 eSIM,无需邮寄等待 eSIM,5G 热点共享 eSIM,续费保号 eSIM,esimka.top">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://resekschrothig.github.io/esimka-cinematic-blackbox/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="eSIMKA Cinematic Blackbox">
+  <meta property="og:description" content="中国大陆可用 eSIM、香港 IP、自动发货与长期短信方案。">
+  <meta property="og:url" content="https://resekschrothig.github.io/esimka-cinematic-blackbox/">
+  <meta property="og:image" content="https://resekschrothig.github.io/esimka-cinematic-blackbox/assets/proof/ip-proof.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "eSIMKA Cinematic Blackbox",
+        "url": "https://resekschrothig.github.io/esimka-cinematic-blackbox/",
+        "description": "基于 blackbox gallery 风格的 eSIM 推广型独立页面。",
+        "inLanguage": "zh-CN"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "为什么很多人需要中国大陆可用 eSIM？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "因为他们需要更轻、更快、更适合作为国际网络、跨境办公、热点共享和备用通信的移动数据通道。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "esimka.top 的核心优势是什么？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "低至 3.5 CNY/G，同时叠加香港 IP、香港号码短信、免国内实名流程、24 小时自动发货、无需邮寄等待和续费保号。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --color-void-black: #000000;
+      --color-carbon: #202020;
+      --color-graphite: #333333;
+      --color-bone: #c0c0c0;
+      --color-smoke: #999999;
+      --color-ash: #b3b3b3;
+      --color-fog: #cccccc;
+      --color-chalk: #ffffff;
+      --color-linen: #f5f5f0;
+      --radius-card: 10px;
+      --radius-pill: 9999px;
+      --page-max-width: 1280px;
+      --shadow-xl: rgba(0, 0, 0, 0.35) 0px 10px 30px 0px, rgba(255, 255, 255, 0.08) 0px 1px 0px 0px inset;
+      --shadow-lg: rgba(0, 0, 0, 0.15) 0px 4px 20px 0px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--color-void-black);
+      color: var(--color-chalk);
+      font-family: Inter, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .wrap { width: min(var(--page-max-width), calc(100% - 32px)); margin: 0 auto; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+      background: rgba(0,0,0,.72);
+    }
+    .topbar-inner {
+      width: min(var(--page-max-width), calc(100% - 32px));
+      margin: 0 auto;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--color-chalk);
+      text-transform: lowercase;
+    }
+    .brand-bars {
+      display: inline-flex;
+      gap: 4px;
+      align-items: center;
+    }
+    .brand-bars i {
+      width: 2px;
+      height: 14px;
+      background: var(--color-chalk);
+      display: block;
+    }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 16px 24px;
+      border-radius: var(--radius-pill);
+      background: var(--color-chalk);
+      color: var(--color-void-black);
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: -0.3px;
+      box-shadow: var(--shadow-lg);
+    }
+    .hero {
+      position: relative;
+      min-height: 100dvh;
+      display: grid;
+      align-items: end;
+      padding: 120px 0 48px;
+      overflow: hidden;
+    }
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,.24), rgba(0,0,0,.86)),
+        radial-gradient(circle at 62% 34%, rgba(255,255,255,.12), transparent 18%),
+        url("assets/proof/ip-proof.jpg") center/cover no-repeat;
+      filter: grayscale(1) contrast(1.08) brightness(.42);
+      transform: scale(1.04);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: min(var(--page-max-width), calc(100% - 32px));
+      margin: 0 auto;
+      text-align: center;
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--color-chalk);
+      font-size: 12px;
+      line-height: 1.5;
+      letter-spacing: .36px;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    h1,h2,h3,p { margin-top: 0; }
+    h1 {
+      margin: 0 auto 20px;
+      max-width: 10ch;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(58px, 11vw, 118px);
+      line-height: 1;
+      letter-spacing: -0.05em;
+      font-weight: 500;
+    }
+    .lead {
+      max-width: 560px;
+      margin: 0 auto 26px;
+      color: var(--color-bone);
+      font-size: 18px;
+      line-height: 1.4;
+      letter-spacing: -0.36px;
+      font-weight: 300;
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .button-primary,
+    .button-ghost,
+    .button-inverted {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 16px 24px;
+      border-radius: var(--radius-pill);
+      font-size: 15px;
+      letter-spacing: -0.3px;
+      font-weight: 500;
+    }
+    .button-primary {
+      background: var(--color-chalk);
+      color: var(--color-void-black);
+      box-shadow: var(--shadow-lg);
+    }
+    .button-ghost {
+      border: 1px solid rgba(255,255,255,.5);
+      color: var(--color-chalk);
+    }
+    section {
+      padding: 96px 0;
+    }
+    .section-head {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    h2 {
+      margin: 0 auto 14px;
+      max-width: 12ch;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(42px, 7vw, 58px);
+      line-height: 1.1;
+      letter-spacing: -0.05em;
+      font-weight: 500;
+    }
+    .section-lead {
+      max-width: 560px;
+      margin: 0 auto;
+      color: var(--color-bone);
+      font-size: 18px;
+      line-height: 1.4;
+      letter-spacing: -0.36px;
+      font-weight: 300;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .image-card {
+      position: relative;
+      min-height: 520px;
+      overflow: hidden;
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-xl);
+      background: var(--color-carbon);
+    }
+    .image-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(.25) contrast(1.06) brightness(.9);
+    }
+    .image-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,.06), rgba(0,0,0,.72));
+    }
+    .badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: rgba(255,255,255,.08);
+      box-shadow: rgba(255,255,255,.08) 0px 1px 0px 0px inset;
+      color: var(--color-chalk);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .card-copy {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      bottom: 20px;
+      z-index: 2;
+    }
+    .card-copy h3 {
+      margin-bottom: 8px;
+      font-size: 22px;
+      line-height: 1.4;
+      letter-spacing: -0.44px;
+      font-weight: 500;
+      color: var(--color-chalk);
+    }
+    .card-copy p {
+      margin-bottom: 0;
+      color: var(--color-ash);
+      font-size: 15px;
+      line-height: 1.5;
+      letter-spacing: -0.02em;
+      font-weight: 300;
+    }
+    .copy-stack {
+      display: grid;
+      gap: 16px;
+    }
+    .copy-card {
+      padding: 24px;
+      border-radius: var(--radius-card);
+      background: var(--color-carbon);
+      border: 1px solid var(--color-graphite);
+    }
+    .copy-card h3 {
+      margin-bottom: 10px;
+      font-size: 30px;
+      line-height: 1.2;
+      letter-spacing: -1.6px;
+      font-weight: 500;
+      color: var(--color-chalk);
+    }
+    .copy-card p, .copy-card li {
+      color: var(--color-bone);
+      font-size: 16px;
+      line-height: 1.5;
+      letter-spacing: -0.28px;
+      font-weight: 300;
+    }
+    .inverted {
+      padding: 40px;
+      border-radius: var(--radius-card);
+      background: var(--color-linen);
+      color: var(--color-void-black);
+    }
+    .inverted h2,
+    .inverted h3,
+    .inverted p {
+      color: var(--color-void-black);
+    }
+    .inverted .button-inverted {
+      background: var(--color-linen);
+      color: var(--color-void-black);
+      border: 1px solid rgba(0,0,0,.18);
+    }
+    .cta-band {
+      padding: 32px;
+      border-radius: var(--radius-card);
+      background: var(--color-carbon);
+      border: 1px solid var(--color-graphite);
+      text-align: center;
+    }
+    .cta-band p {
+      max-width: 560px;
+      margin: 0 auto 20px;
+      color: var(--color-bone);
+      font-size: 18px;
+      line-height: 1.4;
+      letter-spacing: -0.36px;
+      font-weight: 300;
+    }
+    footer {
+      padding: 28px 0 56px;
+      color: var(--color-smoke);
+      font-size: 14px;
+      line-height: 1.5;
+      letter-spacing: -0.28px;
+      font-weight: 300;
+      text-align: center;
+    }
+    @media (max-width: 980px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .image-card { min-height: 420px; }
+    }
+    @media (max-width: 640px) {
+      .topbar-inner,
+      .wrap,
+      .hero-inner { width: min(100% - 20px, var(--page-max-width)); }
+      h1 { max-width: none; font-size: 68px; }
+      h2 { max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span>esimka</span>
+        <span class="brand-bars"><i></i><i></i><i></i></span>
+      </a>
+      <a class="nav-cta" href="https://esimka.top" rel="nofollow sponsored">进入 esimka.top</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media"></div>
+      <div class="hero-inner">
+        <p class="eyebrow">China Mainland eSIM Access</p>
+        <h1>中国大陆可用 eSIM，不必等快递才开始连接</h1>
+        <p class="lead">低至 3.5 CNY/G。支持香港 IP、香港号码短信、免国内实名流程、自动发货、无需邮寄等待与续费保号。对跨境与长期备用场景来说，它更像一个长期入口。</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="https://esimka.top" rel="nofollow sponsored">去看套餐 →</a>
+          <a class="button-ghost" href="#why">先看核心卖点</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="why">
+      <div class="section-head">
+        <h2>为什么很多用户需要这样的 eSIM</h2>
+        <p class="section-lead">他们要的不是一次性流量，而是一条更轻、更快、更适合作为国际网络、跨境办公、热点共享和备用通信的移动数据通道。</p>
+      </div>
+      <div class="grid-2">
+        <article class="image-card">
+          <span class="badge">Hong Kong IP</span>
+          <img src="assets/proof/ip-proof.jpg" alt="香港 IP 与原生 IP 示意图">
+          <div class="card-copy">
+            <h3>香港 IP / 原生国外 IP</h3>
+            <p>适合港区应用、国际应用访问、跨境账号和更自然的网络环境需求。</p>
+          </div>
+        </article>
+        <article class="image-card">
+          <span class="badge">Always On</span>
+          <img src="assets/proof/speed-proof.jpg" alt="eSIM 网络测速截图">
+          <div class="card-copy">
+            <h3>国际网络与热点共享</h3>
+            <p>手机开热点后，电脑、平板、备用机都能一起用。更适合长期备用和跨设备连接。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-head">
+        <h2>核心卖点</h2>
+        <p class="section-lead">`esimka.top` 的价值不在于只卖一个低价包，而在于把价格、IP、短信、交付方式和长期能力放到了一起。</p>
+      </div>
+      <div class="copy-stack">
+        <article class="copy-card">
+          <h3>中国大陆可用，低至 3.5 CNY/G</h3>
+          <p>买 eSIM 不要只看总价，要看每 GB 成本。esimka.top 低至 3.5 CNY/G，适合长期备用、高频跨境上网、热点共享与远程办公。</p>
+        </article>
+        <article class="copy-card">
+          <h3>香港号码短信与续费保号</h3>
+          <p>不只是流量包，也可提供香港号码短信接收能力。到期前续费，可继续使用原号码接收短信，减少频繁换号带来的账号验证成本。</p>
+        </article>
+        <article class="copy-card">
+          <h3>免国内实名流程，24 小时自动发货</h3>
+          <p>相比更重的验证链路和传统实体卡邮寄，esimka.top 更强调自动交付、开通更轻和更快进入可用状态。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-head">
+        <h2>把真实素材放进页面，卖点才站得住</h2>
+        <p class="section-lead">这版不是空口营销。页面把你本地已有的套餐图、IP 图和续费状态图拉进来了，让用户能看到更具体的使用线索。</p>
+      </div>
+      <div class="grid-2">
+        <article class="image-card">
+          <span class="badge">Offer</span>
+          <img src="assets/proof/offer-card.png" alt="套餐展示图">
+          <div class="card-copy">
+            <h3>自动发货与香港出口</h3>
+            <p>更适合不想等物流、想更快上线的人。</p>
+          </div>
+        </article>
+        <article class="image-card">
+          <span class="badge">Renewal</span>
+          <img src="assets/proof/renewal-status.png" alt="续费保号与用量查询截图">
+          <div class="card-copy">
+            <h3>长期号码连续性</h3>
+            <p>长期用户更在意号码是否能保留，短信是否能继续接收。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="inverted">
+        <div class="section-head" style="margin-bottom:20px;">
+          <h2 style="max-width:11ch;">这不是临时连接，而是长期入口</h2>
+          <p class="section-lead" style="max-width:560px;">如果你在找的是中国大陆可用 eSIM、香港 IP eSIM、香港号码短信、自动发货和续费保号，那真正有价值的不是某次便宜，而是整套路径更轻。</p>
+        </div>
+        <div style="text-align:center;">
+          <a class="button-inverted" href="https://esimka.top" rel="nofollow sponsored">打开 esimka.top</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="cta-band">
+        <div class="section-head" style="margin-bottom:20px;">
+          <h2 style="max-width:12ch;">如果你已经在比较这类方案，下一步就是直接看实际套餐</h2>
+          <p>这类页面的作用，是先把关键词、卖点和真实素材讲清楚。真正决定转化的，还是你在 `esimka.top` 看到的实际套餐和交付路径。</p>
+        </div>
+        <a class="button-primary" href="https://esimka.top" rel="nofollow sponsored">进入 esimka.top →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    套餐价格、覆盖、短信能力、号码保留、续费规则、IP 显示和实名要求可能随供应商与运营商规则变化。购买前请以套餐页面说明和客服确认为准，并遵守所在地法律法规、运营商规则和平台服务条款。
+  </footer>
+</body>
+</html>
